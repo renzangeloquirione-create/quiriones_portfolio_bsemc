@@ -48,7 +48,7 @@ works on its own as a fallback editor.
 - **Selected Works** — four projects, each with a full-size viewer.
 - **Artwork Gallery** — three drawings, presented at full scale with a lightbox.
 - **Skills & Tools** — the disciplines and software evidenced by the work. No ratings.
-- **Contact** — email/social area with an honest empty state until details are added.
+- **Contact** — email call-to-action, with the empty state kept for any missing detail.
 - **Studio** — edit content, upload images, save a browser draft, preview it, and export
   a new `data/content.js` for publishing.
 
@@ -189,8 +189,9 @@ value to the full URL (for example
 
 ## 7. Content still to fill
 
-The project and artwork text is populated. Contact details are still blank because they were
-not supplied. Add them in Studio or directly in `data/content.js`.
+The project, artwork, and email content is populated. The optional contact note and social links
+are still blank because they were not supplied. Add them in Studio or directly in
+`data/content.js`.
 
 | Field | Current state | Where |
 | --- | --- | --- |
@@ -200,7 +201,7 @@ not supplied. Add them in Studio or directly in `data/content.js`.
 | Project role / status | Filled (4 projects) | Studio → Projects |
 | Artwork descriptions | Filled (3 artworks) | Studio → Artworks |
 | Artwork years | Filled as 2026 (3 artworks) — correct if needed | Studio → Artworks |
-| Contact email | Empty; public empty state | Studio → Contact |
+| Contact email | Filled: renzangeloquirione@gmail.com | Studio → Contact |
 | Contact note | Empty | Studio → Contact |
 | Social/contact links | Empty list; hidden publicly | Studio → Contact |
 

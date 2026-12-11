@@ -471,7 +471,17 @@
       if (email) {
         const anchor = el("a", "contact-email");
         anchor.href = "mailto:" + email.replace(/^mailto:/i, "");
-        anchor.append(document.createTextNode(email), el("span", null, "↗"));
+        const parts = email.split("@");
+        if (parts.length === 2 && parts[0] && parts[1]) {
+          anchor.append(
+            document.createTextNode(parts[0]),
+            el("wbr"),
+            document.createTextNode("@" + parts[1]),
+            el("span", null, "↗")
+          );
+        } else {
+          anchor.append(document.createTextNode(email), el("span", null, "↗"));
+        }
         slot.append(anchor);
       } else {
         const empty = el("p", "contact-empty", "Contact details will be published here.");

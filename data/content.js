@@ -7,7 +7,7 @@
 window.PORTFOLIO_CONTENT = {
   meta: {
     version: 1,
-    updated: "2026-12-08"
+    updated: "2026-12-12"
   },
 
   profile: {
@@ -164,7 +164,7 @@ window.PORTFOLIO_CONTENT = {
   },
 
   contact: {
-    email: "",
+    email: "renzangeloquirione@gmail.com",
     note: "",
     links: []
   }
